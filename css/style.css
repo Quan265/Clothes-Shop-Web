@@ -1,12 +1,9 @@
+/* Chung */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
   font-family: Arial, sans-serif;
-}
-
-body {
-  min-height: 3000px;
 }
 
 /* ------------------ header -------------------------- */
@@ -522,4 +519,189 @@ body {
 
 .btn-add-cart:hover {
   background-color: #1e293b;
+}
+
+/* Newsletter & Social Section */
+.newsletter-social-section {
+  background-color: #ffffff;
+  padding: 40px 20px;
+  border-bottom: 1px solid #e2e8f0; /* Đường gạch ngang ở dưới cùng */
+}
+
+.newsletter-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+/* Phần Đăng ký Email bên trái */
+.newsletter-left {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.newsletter-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #000000;
+}
+
+/* Ô nhập liệu chuẩn khung viền đỏ bo tròn */
+.newsletter-form {
+  display: flex;
+  align-items: center;
+  border: 1px solid #dc2626; /* Viền đỏ ngoài */
+  border-radius: 25px;       /* Bo tròn tổng thể */
+  padding: 4px 5px 4px 16px;
+  width: 360px;
+  background-color: #ffffff;
+}
+
+.newsletter-form input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 14px;
+  color: #334155;
+  background: transparent;
+}
+
+.newsletter-form input::placeholder {
+  color: #94a3b8;
+}
+
+/* Nút Đăng ký màu đỏ nằm bên trong ô */
+.newsletter-form button {
+  background-color: #b91c1c; /* Màu đỏ thẫm */
+  color: #ffffff;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 18px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+}
+
+.newsletter-form button:hover {
+  background-color: #991b1b;
+}
+
+/* Các Nút Mạng Xã Hội Hình Tròn Bên Phải */
+.social-links {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.social-icon {
+  width: 44px;
+  height: 44px;
+  background-color: #f1f5f9; /* Màu nền xám nhạt tròn */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #334155;
+  font-size: 18px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.social-icon:hover {
+  background-color: #e2e8f0;
+  color: #000000;
+  transform: translateY(-2px);
+}
+
+/* ------------------ footer -------------------------- */
+/* Footer Layout */
+.site-footer {
+  background-color: #ffffff;
+  padding: 50px 20px 60px 20px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.3fr 1.1fr 1fr 1fr 1fr; /* Chia 5 cột cân đối */
+  gap: 30px;
+}
+
+/* Tiêu đề mỗi cột */
+.footer-heading {
+  font-size: 13px;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: 0.5px;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+}
+
+/* Kiểu thông tin liên hệ Cột 1 */
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.contact-icon {
+  font-size: 22px;
+  color: #334155;
+  margin-top: 2px;
+}
+
+.contact-label {
+  display: block;
+  font-size: 12px;
+  color: #64748b;
+  margin-bottom: 2px;
+}
+
+.contact-value {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.contact-link {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f172a;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.contact-link:hover {
+  color: #dc2626;
+}
+
+/* Danh sách link liên kết */
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #334155;
+  font-size: 13.5px;
+  line-height: 1.5;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: #dc2626; /* Đổi màu khi hover */
 }
