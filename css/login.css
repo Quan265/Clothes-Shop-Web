@@ -1,0 +1,319 @@
+/*----------------------------------- Chung -----------------------------------------------*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* ----------------------------------- header ---------------------------------------------- */
+/* Header Container */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 70px;
+  background-color: #ffffff;
+  padding: 15px 40px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+/* Logo */
+.logo {
+  font-size: 22px;
+  font-weight: 800;
+  color: #0f172a;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* Menu Links */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  margin: 0 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #334155;
+  font-size: 17px;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #000000;
+}
+
+/* Khối bên phải chứa Search + Icons */
+.header-action {
+  display: flex;
+  align-items: center; /* Giúp ô search và icons căn thẳng hàng ngang */
+  gap: 24px;
+}
+
+/* Search Box */
+.search-box {
+  display: flex;
+  align-items: center; /* Căn giữa kính lúp và ô input */
+  background-color: #f1f5f9;
+  padding: 8px 16px;
+  border-radius: 6px;
+  width: 260px;
+}
+
+.search-box i {
+  color: #94a3b8;
+  font-size: 14px;
+  margin-right: 10px;
+}
+
+.search-box input {
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 14px;
+  color: #334155;
+  width: 100%;
+}
+
+.search-box input::placeholder {
+  color: #94a3b8;
+}
+
+/* Khối Icon Người dùng & Giỏ hàng */
+.user-action {
+  display: flex;
+  align-items: center; /* Căn thẳng hàng 2 icon SVG */
+  gap: 20px;
+}
+
+.user-action a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.user-action .icon {
+  width: 22px;
+  height: 22px;
+  display: block;
+}
+
+/* -------------------------------------------- footer --------------------------------------------- */
+/* Footer Layout */
+.site-footer {
+  background-color: #ffffff;
+  padding: 50px 20px 60px 20px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.3fr 1.1fr 1fr 1fr 1fr; /* Chia 5 cột cân đối */
+  gap: 30px;
+}
+
+/* Tiêu đề mỗi cột */
+.footer-heading {
+  font-size: 13px;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: 0.5px;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+}
+
+/* Kiểu thông tin liên hệ Cột 1 */
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.contact-icon {
+  font-size: 22px;
+  color: #334155;
+  margin-top: 2px;
+}
+
+.contact-label {
+  display: block;
+  font-size: 12px;
+  color: #64748b;
+  margin-bottom: 2px;
+}
+
+.contact-value {
+  font-size: 15px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.contact-link {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0f172a;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.contact-link:hover {
+  color: #dc2626;
+}
+
+/* Danh sách link liên kết */
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #334155;
+  font-size: 13.5px;
+  line-height: 1.5;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: #dc2626; /* Đổi màu khi hover */
+}
+
+/* ------------------------------------------------ login  ------------------------------------------- */
+/* Background & Layout chung */
+.auth-body {
+  background-color: #f5f5f5;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Card khung trắng */
+.auth-card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 420px;
+  padding: 40px 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.auth-title {
+  text-align: center;
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* Tabs Đăng nhập / Đăng ký */
+.auth-tabs {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 30px;
+}
+
+.tab-item {
+  text-decoration: none;
+  color: #888;
+  font-weight: bold;
+  font-size: 15px;
+  padding-bottom: 8px;
+  position: relative;
+}
+
+.tab-item.active {
+  color: #000;
+}
+
+.tab-item.active::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: #000;
+}
+
+/* Form inputs & Button */
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.field-group {
+  position: relative;
+}
+
+.field-group input {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.field-group input:focus {
+  border-bottom-color: #000;
+}
+
+.toggle-eye {
+  position: absolute;
+  right: 0;
+  top: 10px;
+  color: #888;
+  cursor: pointer;
+}
+
+.btn-submit {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 14px;
+  font-weight: bold;
+  font-size: 14px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.btn-submit:hover {
+  background-color: #222;
+}
+
+.forgot-link {
+  text-align: center;
+  margin-top: 5px;
+}
+
+.forgot-link a {
+  color: #666;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.forgot-link a:hover {
+  text-decoration: underline;
+}

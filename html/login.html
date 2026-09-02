@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      href="../icon/qn_favicon1.ico"
+      type="image/x-icon"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- phải đi ra thư mục roi mới lấy file -->
+    <link rel="stylesheet" href="../css/login.css" />
+    <title>Login</title>
+  </head>
+  <body>
+    <div class="header">
+      <!-- logo: bấm vô logo sẽ về trang chủ -->
+      <a href="index.html" class="logo">Q&N Store</a>
+
+      <!-- Navigation Menu -->
+      <ul class="nav-links">
+        <li>
+          <a href="index.html">Trang Chủ</a>
+        </li>
+        <li>
+          <a href="#">Sản Phẩm</a>
+        </li>
+        <li>
+          <a href="#">Nam</a>
+        </li>
+        <li>
+          <a href="#">Nữ</a>
+        </li>
+        <li>
+          <a href="#">Phụ Kiện</a>
+        </li>
+        <li>
+          <a href="#">Sale</a>
+        </li>
+      </ul>
+
+      <!-- Search and Icon -->
+      <div class="header-action">
+        <!-- search -->
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" placeholder="Tìm kiếm sản phẩm..." />
+        </div>
+
+        <!-- user -->
+        <div class="user-action">
+          <a href="login.html" title="Tài khoản">
+            <img
+              src="../icon/user-svgrepo-com.svg"
+              alt="Tài khoản"
+              class="icon"
+            />
+          </a>
+          <a href="#" title="Giỏ hàng">
+            <img
+              src="../icon/shopping-cart-svgrepo-com.svg"
+              alt="Tài khoản"
+              class="icon"
+            />
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- phần thân -->
+    <div class="auth-body">
+      <div class="auth-card">
+        <h2 class="auth-title">ĐĂNG NHẬP TÀI KHOẢN</h2>
+
+        <!-- Navigation Tabs -->
+        <div class="auth-tabs">
+          <a href="login.html" class="tab-item active">ĐĂNG NHẬP</a>
+          <a href="register.html" class="tab-item">ĐĂNG KÝ</a>
+        </div>
+
+        <!-- Form Đăng Nhập -->
+        <form class="form-container">
+          <div class="field-group">
+            <input type="tel" placeholder="Nhập số điện thoại" required />
+          </div>
+
+          <div class="field-group password-group">
+            <input
+              type="password"
+              placeholder="Mật khẩu"
+              id="login-pass"
+              required
+            />
+            <i
+              class="fa-regular fa-eye-slash toggle-eye"
+              onclick="togglePassword('login-pass', this)"
+            ></i>
+          </div>
+
+          <button type="submit" class="btn-submit">ĐĂNG NHẬP</button>
+
+          <div class="forgot-link">
+            <a href="#">Quên mật khẩu?</a>
+          </div>
+        </form>
+      </div>
+
+      <script>
+        function togglePassword(inputId, icon) {
+          const input = document.getElementById(inputId);
+          if (input.type === "password") {
+            input.type = "text";
+            icon.classList.replace("fa-eye-slash", "fa-eye");
+          } else {
+            input.type = "password";
+            icon.classList.replace("fa-eye", "fa-eye-slash");
+          }
+        }
+      </script>
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="site-footer">
+      <div class="footer-container">
+        <!-- Cột 1: Thông tin công ty & Hotline -->
+        <div class="footer-col">
+          <h3 class="footer-heading">CÔNG TY CỔ PHẦN Q&N Store</h3>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-phone-volume contact-icon"></i>
+            <div>
+              <span class="contact-label">Hotline</span>
+              <strong class="contact-value">999999999</strong>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-store contact-icon"></i>
+            <div>
+              <span class="contact-label">Shop</span>
+              <a href="#" class="contact-link">Hệ thống các cửa hàng</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cột 2: Chính sách -->
+        <div class="footer-col">
+          <h3 class="footer-heading">CHÍNH SÁCH</h3>
+          <ul class="footer-links">
+            <li><a href="#">Chính sách đổi trả, bảo hành</a></li>
+            <li><a href="#">Chính sách bảo mật</a></li>
+            <li><a href="#">Chính sách giao hàng</a></li>
+            <li><a href="#">Chính sách hợp tác & đầu tư</a></li>
+            <li><a href="#">Chính sách khách hàng thân thiết</a></li>
+          </ul>
+        </div>
+
+        <!-- Cột 3: Chăm sóc khách hàng -->
+        <div class="footer-col">
+          <h3 class="footer-heading">CHĂM SÓC KHÁCH HÀNG</h3>
+          <ul class="footer-links">
+            <li><a href="#">Tổng đài chăm sóc khách hàng</a></li>
+            <li><a href="#">Hướng dẫn chọn size</a></li>
+          </ul>
+        </div>
+
+        <!-- Cột 4: Tài liệu - Tuyển dụng -->
+        <div class="footer-col">
+          <h3 class="footer-heading">TÀI LIỆU - TUYỂN DỤNG</h3>
+          <ul class="footer-links">
+            <li><a href="#">Tuyển dụng</a></li>
+          </ul>
+        </div>
+
+        <!-- Cột 5: Về 5S Fashion -->
+        <div class="footer-col">
+          <h3 class="footer-heading">VỀ Q&N Store</h3>
+          <ul class="footer-links">
+            <li><a href="#">Tin tức</a></li>
+            <li><a href="#">Hệ thống cửa hàng</a></li>
+            <li><a href="#">Về chúng tôi</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
