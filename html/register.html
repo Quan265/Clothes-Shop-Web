@@ -12,29 +12,83 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
+    <!-- Nhúng font Inter từ Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <!-- phải đi ra thư mục roi mới lấy file -->
+    <link rel="stylesheet" href="../css/style.css" />
     <link rel="stylesheet" href="../css/login.css" />
     <title>Register</title>
   </head>
   <body>
+    <!-- header -->
     <div class="header">
-      <!-- logo: bấm vô logo sẽ về trang chủ -->
-      <a href="index.html" class="logo">Q&N Store</a>
+      <!-- Logo -->
+      <a href="#" class="logo">Q&N Store</a>
 
       <!-- Navigation Menu -->
       <ul class="nav-links">
         <li>
-          <a href="index.html">Trang Chủ</a>
+          <a href="#">Trang Chủ</a>
         </li>
-        <li>
-          <a href="#">Sản Phẩm</a>
+
+        <!-- Mục Sản Phẩm chứa Mega Menu -->
+        <li class="has-mega-menu">
+          <a href="#"
+            >Sản Phẩm <i class="fa-solid fa-chevron-down arrow-icon"></i
+          ></a>
+
+          <!-- Khung Mega Menu ẩn bên dưới -->
+          <div class="mega-menu">
+            <div class="mega-menu-container">
+              <!-- Cột 1: Áo nam -->
+              <div class="mega-col">
+                <h4>ÁO NAM</h4>
+                <ul>
+                  <li><a href="#">Áo thun</a></li>
+                  <li><a href="#">Áo polo</a></li>
+                  <li><a href="#">Áo Sơmi</a></li>
+                  <li><a href="#">Áo khoác</a></li>
+                  <li><a href="#">Hoodie</a></li>
+                </ul>
+              </div>
+
+              <!-- Cột 2: Quần nam -->
+              <div class="mega-col">
+                <h4>QUẦN NAM</h4>
+                <ul>
+                  <li><a href="#">Quần Jean</a></li>
+                  <li><a href="#">Quần tây</a></li>
+                  <li><a href="#">Quần short</a></li>
+                </ul>
+              </div>
+
+              <!-- Cột 3: Phụ kiện -->
+              <div class="mega-col">
+                <h4>PHỤ KIỆN</h4>
+                <ul>
+                  <li><a href="#">Nịt</a></li>
+                  <li><a href="#">Giày, dép</a></li>
+                  <li><a href="#">Vớ</a></li>
+                </ul>
+              </div>
+
+              <!-- Cột 4: Đồ theo set -->
+              <div class="mega-col">
+                <h4>ĐỒ THEO SET</h4>
+                <ul>
+                  <li><a href="#">Đồ thể thao</a></li>
+                  <li><a href="#">Đồ đi biển</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
         </li>
-        <li>
-          <a href="#">Nam</a>
-        </li>
-        <li>
-          <a href="#">Nữ</a>
-        </li>
+
         <li>
           <a href="#">Phụ Kiện</a>
         </li>
@@ -45,13 +99,11 @@
 
       <!-- Search and Icon -->
       <div class="header-action">
-        <!-- search -->
         <div class="search-box">
           <i class="fa-solid fa-magnifying-glass"></i>
           <input type="text" placeholder="Tìm kiếm sản phẩm..." />
         </div>
 
-        <!-- user -->
         <div class="user-action">
           <a href="login.html" title="Tài khoản">
             <img
@@ -63,7 +115,7 @@
           <a href="#" title="Giỏ hàng">
             <img
               src="../icon/shopping-cart-svgrepo-com.svg"
-              alt="Tài khoản"
+              alt="Giỏ hàng"
               class="icon"
             />
           </a>
@@ -134,7 +186,7 @@
             <i class="fa-solid fa-phone-volume contact-icon"></i>
             <div>
               <span class="contact-label">Hotline</span>
-              <strong class="contact-value">999999999</strong>
+              <strong class="contact-value">9999 9999</strong>
             </div>
           </div>
 
@@ -143,6 +195,7 @@
             <div>
               <span class="contact-label">Shop</span>
               <a href="#" class="contact-link">Hệ thống các cửa hàng</a>
+              <h6><br />97 Man Thiện, Thủ Đức, Hồ Chí Minh</h6>
             </div>
           </div>
         </div>
@@ -151,11 +204,13 @@
         <div class="footer-col">
           <h3 class="footer-heading">CHÍNH SÁCH</h3>
           <ul class="footer-links">
-            <li><a href="#">Chính sách đổi trả, bảo hành</a></li>
-            <li><a href="#">Chính sách bảo mật</a></li>
-            <li><a href="#">Chính sách giao hàng</a></li>
-            <li><a href="#">Chính sách hợp tác & đầu tư</a></li>
-            <li><a href="#">Chính sách khách hàng thân thiết</a></li>
+            <li>
+              <a href="ChinhSachDoiTra_BaoHanh.html"
+                >Chính sách đổi trả, bảo hành</a
+              >
+            </li>
+            <li><a href="ChinhSachBaoMat.html">Chính sách bảo mật</a></li>
+            <li><a href="ChinhSachGiaoHang.html">Chính sách giao hàng</a></li>
           </ul>
         </div>
 
@@ -163,8 +218,7 @@
         <div class="footer-col">
           <h3 class="footer-heading">CHĂM SÓC KHÁCH HÀNG</h3>
           <ul class="footer-links">
-            <li><a href="#">Tổng đài chăm sóc khách hàng</a></li>
-            <li><a href="#">Hướng dẫn chọn size</a></li>
+            <li><a href="#">Tổng đài chăm sóc khách hàng: <strong>9999 9999</strong></a></li>
           </ul>
         </div>
 

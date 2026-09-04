@@ -7,72 +7,178 @@
 }
 
 /* ------------------ header -------------------------- */
-/* Header Container */
+/* Layout chung cho Header */
 .header {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  width: 100%;
-  height: 70px;
-  background-color: #ffffff;
   padding: 15px 40px;
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
-  position: fixed;
-  top: 0;
-  left: 0;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  position: relative; /* Bắt buộc để Mega Menu căn chỉnh chính xác */
   z-index: 1000;
 }
 
-/* Logo */
 .logo {
-  font-size: 22px;
-  font-weight: 800;
-  color: #0f172a;
+  font-size: 24px;
+  font-weight: 700;
+  color: #0b1a30;
   text-decoration: none;
-  white-space: nowrap;
 }
 
-/* Menu Links */
 .nav-links {
   display: flex;
   list-style: none;
   gap: 30px;
-  margin: 0 20px;
+  margin: 0;
+  padding: 0;
 }
 
-.nav-links a {
+.nav-links > li > a {
   text-decoration: none;
-  color: #334155;
-  font-size: 17px;
-  font-weight: 500;
-  transition: color 0.2s ease;
+  color: #111827;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 10px 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: color 0.2s;
 }
 
-.nav-links a:hover {
-  color: #000000;
+.nav-links > li > a:hover {
+  color: #f59e0b;
 }
 
-/* Khối bên phải chứa Search + Icons */
+.arrow-icon {
+  font-size: 12px;
+}
+
+/* ----------------------------------
+   CẤU HÌNH MEGA MENU HOVER
+---------------------------------- */
+
+.has-mega-menu {
+  position: static; /* Để Mega Menu phủ rộng toàn bộ chiều ngang của Header */
+}
+
+.mega-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background: #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  border-top: 1px solid #f3f4f6;
+  
+  /* Hiệu ứng ẩn/hiện mượt */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.25s ease-in-out;
+}
+
+/* Khi hover vào li "Sản Phẩm" thì hiện Mega Menu */
+.has-mega-menu:hover .mega-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* Bố cục bên trong Mega Menu */
+.mega-menu-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 25px 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1.3fr;
+  gap: 20px;
+  text-align: left;
+}
+
+.mega-col h4 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #0b1a30;
+  margin-bottom: 12px;
+  letter-spacing: 0.5px;
+}
+
+.mega-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.mega-col ul li {
+  margin-bottom: 8px;
+}
+
+.mega-col ul li a {
+  text-decoration: none;
+  color: #4b5563;
+  font-size: 14px;
+  font-weight: 400;
+  transition: color 0.2s;
+}
+
+.mega-col ul li a:hover {
+  color: #f59e0b;
+  font-weight: 600;
+}
+
+/* Cột Banners bên phải */
+.mega-banners {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-left: 1px solid #f3f4f6;
+  padding-left: 20px;
+}
+
+.banner-card {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  height: 100px;
+}
+
+.banner-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.banner-card:hover img {
+  transform: scale(1.05);
+}
+
+.banner-title {
+  position: absolute;
+  bottom: 8px;
+  left: 10px;
+  right: 10px;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 11px;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.7);
+}
+
+/* Header Action (Search & Icons) */
 .header-action {
   display: flex;
-  align-items: center; /* Giúp ô search và icons căn thẳng hàng ngang */
-  gap: 24px;
+  align-items: center;
+  gap: 20px;
 }
 
-/* Search Box */
 .search-box {
   display: flex;
-  align-items: center; /* Căn giữa kính lúp và ô input */
-  background-color: #f1f5f9;
-  padding: 8px 16px;
-  border-radius: 6px;
-  width: 260px;
-}
-
-.search-box i {
-  color: #94a3b8;
-  font-size: 14px;
-  margin-right: 10px;
+  align-items: center;
+  background-color: #f3f4f6;
+  padding: 8px 14px;
+  border-radius: 20px;
+  gap: 8px;
 }
 
 .search-box input {
@@ -80,40 +186,41 @@
   background: transparent;
   outline: none;
   font-size: 14px;
-  color: #334155;
-  width: 100%;
 }
 
-.search-box input::placeholder {
-  color: #94a3b8;
-}
-
-/* Khối Icon Người dùng & Giỏ hàng */
 .user-action {
   display: flex;
-  align-items: center; /* Căn thẳng hàng 2 icon SVG */
-  gap: 20px;
-}
-
-.user-action a {
-  display: flex;
   align-items: center;
-  text-decoration: none;
+  gap: 15px;
 }
 
 .user-action .icon {
   width: 22px;
   height: 22px;
-  display: block;
 }
 
 /* ------------------ body -------------------------- */
 /* Hero Banner Section */
 .hero {
-  background-color: #000000;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("../img/bia.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
   color: #ffffff;
   text-align: center;
-  padding: 100px 20px;
+  padding: 120px 20px;
+  min-height: 85vh;
+
   width: 100%;
   display: flex;
   justify-content: center;
@@ -131,10 +238,11 @@
 }
 
 .hero-content h1 {
-  font-size: 42px;
+  font-size: 56px;
   font-weight: 800;
   line-height: 1.2;
-  margin-bottom: 20px;
+  letter-spacing: -1px;
+  margin-bottom: 24px;
 }
 
 .hero-content h1 .highlight {
@@ -142,10 +250,12 @@
 }
 
 .hero-content p {
-  color: #d1d5db;
-  font-size: 16px;
+  color: #e5e7eb;
+  font-size: 20px;
+  font-weight: 400;
   line-height: 1.6;
-  margin-bottom: 30px;
+  letter-spacing: 0.2px;
+  margin-bottom: 40px;
 }
 
 .hero-buttons {
@@ -225,106 +335,6 @@
   color: #666666;
 }
 
-/* Vouchers Styling */
-.vouchers-grid {
-  max-width: 1200px;
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-}
-
-.voucher-card {
-  display: flex;
-  background-color: #fff0f0;
-  border: 1px dashed #e53935;
-  border-radius: 8px;
-  overflow: hidden;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
-}
-
-.voucher-left {
-  flex: 1;
-  padding: 12px 14px;
-  border-right: 1px dashed #e53935;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-.voucher-info-wrapper {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  margin-bottom: 8px;
-}
-
-.voucher-icon {
-  font-size: 20px;
-  color: #c62828;
-  margin-top: 2px;
-}
-
-.voucher-title {
-  font-size: 16px;
-  font-weight: 800;
-  color: #b71c1c;
-}
-
-.voucher-condition {
-  font-size: 12px;
-  font-weight: 600;
-  color: #424242;
-}
-
-.voucher-badge {
-  display: inline-block;
-  background-color: #ffcdd2;
-  color: #b71c1c;
-  font-size: 11px;
-  padding: 2px 8px;
-  border-radius: 3px;
-  width: fit-content;
-  margin-bottom: 8px;
-}
-
-.voucher-expiry {
-  font-size: 11px;
-  color: #757575;
-}
-
-.voucher-right {
-  width: 110px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  padding: 10px;
-}
-
-.voucher-count {
-  font-size: 11px;
-  color: #757575;
-  font-style: italic;
-}
-
-.btn-save {
-  background-color: #990000;
-  color: #ffffff;
-  border: none;
-  padding: 6px 14px;
-  border-radius: 4px;
-  font-size: 12px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: background-color 0.2s ease;
-}
-
-.btn-save:hover {
-  background-color: #7a0000;
-}
-
 /* Featured Products Section */
 .featured-products {
   background-color: #ffffff;
@@ -350,7 +360,7 @@
   justify-content: center;
   align-items: center;
   background-color: #f1f5f9; /* Màu nền xám nhạt */
-  border-radius: 30px;        /* Bo tròn khung ngoài */
+  border-radius: 30px; /* Bo tròn khung ngoài */
   padding: 4px;
   max-width: 650px;
   margin: 30px auto 0 auto;
@@ -399,7 +409,9 @@
   border-radius: 12px;
   overflow: hidden;
   text-align: left;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
 }
 
 .product-card:hover {
@@ -555,7 +567,7 @@
   display: flex;
   align-items: center;
   border: 1px solid #dc2626; /* Viền đỏ ngoài */
-  border-radius: 25px;       /* Bo tròn tổng thể */
+  border-radius: 25px; /* Bo tròn tổng thể */
   padding: 4px 5px 4px 16px;
   width: 360px;
   background-color: #ffffff;
@@ -700,8 +712,117 @@
   font-size: 13.5px;
   line-height: 1.5;
   transition: color 0.2s ease;
-}
+}                                                                                                                                                                                                                               
 
 .footer-links a:hover {
   color: #dc2626; /* Đổi màu khi hover */
+}
+
+-------------------------------------------------------------------------------------------------------
+/* Các Chính Sách */
+/* Khung bao ngoài đẩy nội dung xuống dưới Header cố định */
+.page-wrapper {
+  padding-top: 140px; /* Khoảng cách giúp không bị Header che mất chữ */
+  padding-bottom: 60px;
+  background-color: #ffffff;
+  min-height: 80vh;
+}
+
+/* Khung chứa giới hạn chiều rộng để nội dung không bị dãn tràn màn hình */
+.policy-container {
+  max-width: 900px;
+  margin: 120px auto 50px;
+  padding: 0 20px;
+  font-family:
+    "Inter",
+    -apple-system,
+    sans-serif;
+  color: #333333;
+}
+
+/* Tiêu đề chính */
+.policy-main-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #0b1a30;
+}
+
+/* Thẻ Accordion */
+.policy-card {
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  overflow: hidden;
+  transition: all 0.2s ease;
+}
+
+.policy-card[open] {
+  background-color: #ffffff;
+  border-color: #0b1a30;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.policy-header {
+  padding: 18px 24px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style: none;
+  user-select: none;
+}
+
+.policy-header::-webkit-details-marker {
+  display: none;
+}
+
+.policy-header:hover {
+  background-color: #f3f4f6;
+}
+
+.policy-title {
+  color: #0b1a30;
+}
+
+.policy-icon {
+  font-size: 20px;
+  font-weight: bold;
+  color: #f59e0b;
+  transition: transform 0.2s ease;
+}
+
+.policy-card[open] .policy-icon {
+  transform: rotate(45deg);
+}
+
+.policy-body {
+  padding: 0 24px 20px 24px;
+  border-top: 1px solid #f3f4f6;
+  line-height: 1.6;
+}
+
+.policy-body ul {
+  padding-left: 20px;
+  margin-top: 12px;
+}
+
+.policy-body li {
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.policy-contact {
+  text-align: center;
+  margin-top: 32px;
+  font-size: 16px;
+  color: #4b5563;
+}
+
+.policy-contact strong {
+  color: #f59e0b;
 }

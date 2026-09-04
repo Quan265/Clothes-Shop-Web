@@ -12,13 +12,21 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
+    <!-- Nhúng font Inter từ Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <!-- phải đi ra thư mục roi mới lấy file -->
-    <link rel="stylesheet" href="../css/style.css" /> 
+    <link rel="stylesheet" href="../css/style.css" />
     <title>Q&N Store</title>
   </head>
   <body>
+    <!-- header -->
     <div class="header">
-      <!-- logo: bấm vô logo sẽ về trang chủ -->
+      <!-- Logo -->
       <a href="#" class="logo">Q&N Store</a>
 
       <!-- Navigation Menu -->
@@ -26,15 +34,60 @@
         <li>
           <a href="#">Trang Chủ</a>
         </li>
-        <li>
-          <a href="#">Sản Phẩm</a>
+
+        <!-- Mục Sản Phẩm chứa Mega Menu -->
+        <li class="has-mega-menu">
+          <a href="#"
+            >Sản Phẩm <i class="fa-solid fa-chevron-down arrow-icon"></i
+          ></a>
+
+          <!-- Khung Mega Menu ẩn bên dưới -->
+          <div class="mega-menu">
+            <div class="mega-menu-container">
+              <!-- Cột 1: Áo nam -->
+              <div class="mega-col">
+                <h4>ÁO NAM</h4>
+                <ul>
+                  <li><a href="#">Áo thun</a></li>
+                  <li><a href="#">Áo polo</a></li>
+                  <li><a href="#">Áo Sơmi</a></li>
+                  <li><a href="#">Áo khoác</a></li>
+                  <li><a href="#">Hoodie</a></li>
+                </ul>
+              </div>
+
+              <!-- Cột 2: Quần nam -->
+              <div class="mega-col">
+                <h4>QUẦN NAM</h4>
+                <ul>
+                  <li><a href="#">Quần Jean</a></li>
+                  <li><a href="#">Quần tây</a></li>
+                  <li><a href="#">Quần short</a></li>
+                </ul>
+              </div>
+
+              <!-- Cột 3: Phụ kiện -->
+              <div class="mega-col">
+                <h4>PHỤ KIỆN</h4>
+                <ul>
+                  <li><a href="#">Nịt</a></li>
+                  <li><a href="#">Giày, dép</a></li>
+                  <li><a href="#">Vớ</a></li>
+                </ul>
+              </div>
+
+              <!-- Cột 4: Đồ theo set -->
+              <div class="mega-col">
+                <h4>ĐỒ THEO SET</h4>
+                <ul>
+                  <li><a href="#">Đồ thể thao</a></li>
+                  <li><a href="#">Đồ đi biển</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
         </li>
-        <li>
-          <a href="#">Nam</a>
-        </li>
-        <li>
-          <a href="#">Nữ</a>
-        </li>
+
         <li>
           <a href="#">Phụ Kiện</a>
         </li>
@@ -45,13 +98,11 @@
 
       <!-- Search and Icon -->
       <div class="header-action">
-        <!-- search -->
         <div class="search-box">
           <i class="fa-solid fa-magnifying-glass"></i>
           <input type="text" placeholder="Tìm kiếm sản phẩm..." />
         </div>
 
-        <!-- user -->
         <div class="user-action">
           <a href="login.html" title="Tài khoản">
             <img
@@ -63,7 +114,7 @@
           <a href="#" title="Giỏ hàng">
             <img
               src="../icon/shopping-cart-svgrepo-com.svg"
-              alt="Tài khoản"
+              alt="Giỏ hàng"
               class="icon"
             />
           </a>
@@ -72,28 +123,28 @@
     </div>
 
     <!-- phần thân -->
-
+     
     <!-- Hero Banner Section -->
     <section class="hero">
       <div class="hero-content">
         <h1>
           Bộ Sưu Tập<br />
-          <span class="highlight">Thời Trang 2026</span>
+          <span class="highlight">Thời Trang Nam 2026</span>
         </h1>
         <p>
-          Khám phá xu hướng thời trang mới nhất với chất lượng cao và giá cả hợp
-          lý
+          Khám phá xu hướng thời trang nam mới nhất với chất lượng cao và giá cả
+          hợp lý
         </p>
         <div class="hero-buttons">
+          <!-- chuyển hướng đến trang sản phẩm -->
           <a href="#" class="btn btn-primary">Mua Ngay</a>
           <a href="#" class="btn btn-secondary">Xem Chi Tiết</a>
         </div>
       </div>
     </section>
 
-    <!-- Features & Vouchers Section -->
+    <!-- Features Section -->
     <section class="store-features-vouchers">
-      <!-- Group 1: Features -->
       <div class="features-grid">
         <div class="feature-item">
           <i class="fa-solid fa-box-archive"></i>
@@ -119,66 +170,6 @@
           <p>Hỗ trợ từ 7h30-22h mỗi ngày</p>
         </div>
       </div>
-
-      <!-- Group 2: Vouchers -->
-      <div class="vouchers-grid">
-        <!-- Voucher 1 -->
-        <div class="voucher-card">
-          <div class="voucher-left">
-            <div class="voucher-info-wrapper">
-              <i class="fa-solid fa-ticket voucher-icon"></i>
-              <div>
-                <div class="voucher-title">Giảm 10.000K</div>
-                <div class="voucher-condition">Đơn tối thiểu 129.000K</div>
-              </div>
-            </div>
-            <div class="voucher-badge">Áp dụng toàn shop</div>
-            <div class="voucher-expiry">HSD: 01.09.2026</div>
-          </div>
-          <div class="voucher-right">
-            <span class="voucher-count">(Còn 133 lượt)</span>
-            <button class="btn-save">Lưu mã</button>
-          </div>
-        </div>
-
-        <!-- Voucher 2 -->
-        <div class="voucher-card">
-          <div class="voucher-left">
-            <div class="voucher-info-wrapper">
-              <i class="fa-solid fa-ticket voucher-icon"></i>
-              <div>
-                <div class="voucher-title">Giảm 50.000K</div>
-                <div class="voucher-condition">Đơn tối thiểu 699.000K</div>
-              </div>
-            </div>
-            <div class="voucher-badge">Áp dụng toàn shop</div>
-            <div class="voucher-expiry">HSD: 01.09.2026</div>
-          </div>
-          <div class="voucher-right">
-            <span class="voucher-count">(Còn 198 lượt)</span>
-            <button class="btn-save">Lưu mã</button>
-          </div>
-        </div>
-
-        <!-- Voucher 3 -->
-        <div class="voucher-card">
-          <div class="voucher-left">
-            <div class="voucher-info-wrapper">
-              <i class="fa-solid fa-ticket voucher-icon"></i>
-              <div>
-                <div class="voucher-title">Giảm 25.000K</div>
-                <div class="voucher-condition">Đơn tối thiểu 399.000K</div>
-              </div>
-            </div>
-            <div class="voucher-badge">Áp dụng toàn shop</div>
-            <div class="voucher-expiry">HSD: 01.09.2026</div>
-          </div>
-          <div class="voucher-right">
-            <span class="voucher-count">(Còn 179 lượt)</span>
-            <button class="btn-save">Lưu mã</button>
-          </div>
-        </div>
-      </div>
     </section>
 
     <!-- Featured Products Section Header -->
@@ -186,15 +177,6 @@
       <div class="section-title">
         <h2>Sản phẩm nổi bật</h2>
         <p>Khám phá bộ sưu tập thời trang mới nhất</p>
-      </div>
-
-      <!-- Thanh lọc danh mục sản phẩm -->
-      <div class="filter-tabs">
-        <button class="tab-btn active">Tất cả</button>
-        <button class="tab-btn">Nam</button>
-        <button class="tab-btn">Nữ</button>
-        <button class="tab-btn">Giày</button>
-        <button class="tab-btn">Phụ kiện</button>
       </div>
     </section>
 
@@ -204,10 +186,7 @@
       <div class="product-card">
         <div class="product-img-wrapper">
           <span class="badge-sale">Sale</span>
-          <img
-            src="../img/ao_den.jpg"
-            alt="Áo Thun Basic Premium"
-          />
+          <img src="../img/ao_den.jpg" alt="Áo Thun Basic Premium" />
         </div>
         <div class="product-info">
           <span class="product-category">Áo Nam</span>
@@ -237,10 +216,7 @@
       <!-- Sản phẩm 2 -->
       <div class="product-card">
         <div class="product-img-wrapper">
-          <img
-            src="../img/sweter.jpg"
-            alt="Hoodie Streetwear"
-          />
+          <img src="../img/sweter.jpg" alt="Hoodie Streetwear" />
         </div>
         <div class="product-info">
           <span class="product-category">Áo Nam</span>
@@ -269,10 +245,7 @@
       <!-- Sản phẩm 3 (Có thể nhân bản thêm nếu muốn) -->
       <div class="product-card">
         <div class="product-img-wrapper">
-          <img
-            src="../img/giaySneaker.jpg"
-            alt="Giày Snaker Sport"
-          />
+          <img src="../img/giaySneaker.jpg" alt="Giày Snaker Sport" />
         </div>
         <div class="product-info">
           <span class="product-category">Giày</span>
@@ -302,14 +275,11 @@
       <div class="product-card">
         <div class="product-img-wrapper">
           <span class="badge-sale">Sale</span>
-          <img
-            src="../img/tuiXach.jpg"
-            alt="Túi Xách Da Cao Cấp"
-          />
+          <img src="../img/quanKakiNam.jpg" alt="Quần Kaki Nam" />
         </div>
         <div class="product-info">
-          <span class="product-category">Phụ kiện</span>
-          <h3 class="product-title">Túi Xách Da Cao Cấp</h3>
+          <span class="product-category">Quần</span>
+          <h3 class="product-title">Quần Kaki Nam</h3>
           <div class="product-rating">
             <div class="stars">
               <i class="fa-solid fa-star"></i>
@@ -322,8 +292,8 @@
           </div>
           <div class="product-bottom">
             <div class="price-wrapper">
-              <span class="price-current">450.000 đ</span>
-              <span class="price-old">550.000 đ</span>
+              <span class="price-current">250.000 đ</span>
+              <span class="price-old">300.000 đ</span>
             </div>
             <button class="btn-add-cart">
               <i class="fa-solid fa-cart-shopping"></i> Thêm
@@ -339,10 +309,7 @@
       <div class="product-card">
         <div class="product-img-wrapper">
           <span class="badge-sale">Sale</span>
-          <img
-            src="../img/quanthun.jpg"
-            alt="Quần thun"
-          />
+          <img src="../img/quanthun.jpg" alt="Quần thun" />
         </div>
         <div class="product-info">
           <span class="product-category">Quần Nam</span>
@@ -372,10 +339,7 @@
       <!-- Sản phẩm 2 -->
       <div class="product-card">
         <div class="product-img-wrapper">
-          <img
-            src="../img/aoSoMi.jpg"
-            alt="Sơ mi"
-          />
+          <img src="../img/aoSoMi.jpg" alt="Sơ mi" />
         </div>
         <div class="product-info">
           <span class="product-category">Áo Nam</span>
@@ -405,14 +369,11 @@
       <div class="product-card">
         <div class="product-img-wrapper">
           <span class="badge-sale">Sale</span>
-          <img
-            src="../img/chanVay.jpg"
-            alt="Chân váy"
-          />
+          <img src="../img/dayNit.jpg" alt="Dây Nịt" />
         </div>
         <div class="product-info">
-          <span class="product-category">Áo nữ</span>
-          <h3 class="product-title">Chân váy</h3>
+          <span class="product-category">Phụ Kiện</span>
+          <h3 class="product-title">Dây Nịt</h3>
           <div class="product-rating">
             <div class="stars">
               <i class="fa-solid fa-star"></i>
@@ -438,14 +399,11 @@
       <!-- Sản phẩm 4 -->
       <div class="product-card">
         <div class="product-img-wrapper">
-          <img
-            src="../img/aoLen.jpg"
-            alt="Áo khoác len cardigan nữ"
-          />
+          <img src="../img/doTheThao.jpg" alt="Đồ thể thao nam" />
         </div>
         <div class="product-info">
-          <span class="product-category">Áo nữ</span>
-          <h3 class="product-title">Áo khoác len cardigan nữ</h3>
+          <span class="product-category">Áo nam</span>
+          <h3 class="product-title">Đồ thể thao nam</h3>
           <div class="product-rating">
             <div class="stars">
               <i class="fa-solid fa-star"></i>
@@ -471,11 +429,17 @@
     <!-- Newsletter & Social Section -->
     <section class="newsletter-social-section">
       <div class="newsletter-container">
-        <!-- Cột bên trái: Đăng ký email -->
+        <!-- Cột bên trái: Đăng ký sđt -->
         <div class="newsletter-left">
           <h2 class="newsletter-title">Đăng Ký Nhận Khuyến Mãi</h2>
           <form class="newsletter-form" onsubmit="return false;">
-            <input type="email" placeholder="Nhập Email của bạn" required />
+            <input
+              type="tel"
+              placeholder="Nhập số điện thoại của bạn"
+              pattern="[0-9]{10}"
+              title="Vui lòng nhập đúng số điện thoại (10 chữ số)"
+              required
+            />
             <button type="submit">Đăng ký</button>
           </form>
         </div>
@@ -516,7 +480,7 @@
             <i class="fa-solid fa-phone-volume contact-icon"></i>
             <div>
               <span class="contact-label">Hotline</span>
-              <strong class="contact-value">999999999</strong>
+              <strong class="contact-value">9999 9999</strong>
             </div>
           </div>
 
@@ -525,6 +489,7 @@
             <div>
               <span class="contact-label">Shop</span>
               <a href="#" class="contact-link">Hệ thống các cửa hàng</a>
+              <h6><br />97 Man Thiện, Thủ Đức, Hồ Chí Minh</h6>
             </div>
           </div>
         </div>
@@ -533,11 +498,13 @@
         <div class="footer-col">
           <h3 class="footer-heading">CHÍNH SÁCH</h3>
           <ul class="footer-links">
-            <li><a href="#">Chính sách đổi trả, bảo hành</a></li>
-            <li><a href="#">Chính sách bảo mật</a></li>
-            <li><a href="#">Chính sách giao hàng</a></li>
-            <li><a href="#">Chính sách hợp tác & đầu tư</a></li>
-            <li><a href="#">Chính sách khách hàng thân thiết</a></li>
+            <li>
+              <a href="ChinhSachDoiTra_BaoHanh.html"
+                >Chính sách đổi trả, bảo hành</a
+              >
+            </li>
+            <li><a href="ChinhSachBaoMat.html">Chính sách bảo mật</a></li>
+            <li><a href="ChinhSachGiaoHang.html">Chính sách giao hàng</a></li>
           </ul>
         </div>
 
@@ -545,8 +512,11 @@
         <div class="footer-col">
           <h3 class="footer-heading">CHĂM SÓC KHÁCH HÀNG</h3>
           <ul class="footer-links">
-            <li><a href="#">Tổng đài chăm sóc khách hàng</a></li>
-            <li><a href="#">Hướng dẫn chọn size</a></li>
+            <li>
+              <a href="#"
+                >Tổng đài chăm sóc khách hàng: <strong>9999 9999</strong></a
+              >
+            </li>
           </ul>
         </div>
 
