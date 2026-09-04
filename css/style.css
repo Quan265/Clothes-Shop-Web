@@ -15,7 +15,12 @@
   padding: 15px 40px;
   background-color: #ffffff;
   border-bottom: 1px solid #e5e7eb;
-  position: relative; /* Bắt buộc để Mega Menu căn chỉnh chính xác */
+
+  position: fixed; /* Đổi từ relative sang fixed để ghim */
+  top: 0;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box; /* Đảm bảo padding không làm tràn chiều rộng */
   z-index: 1000;
 }
 
