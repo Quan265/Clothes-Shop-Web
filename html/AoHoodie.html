@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      href="../icon/qn_favicon1.ico"
+      type="image/x-icon"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Nhúng font Inter từ Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- phải đi ra thư mục roi mới lấy file -->
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/AoThun.css" />
+    <title>Áo Hoodie</title>
+  </head>
+  <body>
+    <!-- header -->
+    <div class="header">
+      <!-- Logo -->
+      <a href="index.html" class="logo">Q&N Store</a>
+
+      <!-- Navigation Menu -->
+      <ul class="nav-links">
+        <li>
+          <a href="index.html">Trang Chủ</a>
+        </li>
+
+        <!-- Mục Sản Phẩm chứa Mega Menu -->
+        <li class="has-mega-menu">
+          <a href="index.html"
+            >Sản Phẩm <i class="fa-solid fa-chevron-down arrow-icon"></i
+          ></a>
+
+          <!-- Khung Mega Menu ẩn bên dưới -->
+          <div class="mega-menu">
+            <div class="mega-menu-container">
+              <!-- Cột 1: Áo nam -->
+              <div class="mega-col">
+                <h4>ÁO NAM</h4>
+                <ul>
+                  <li><a href="AoThun.html">Áo thun</a></li>
+                  <li><a href="AoPolo.html">Áo polo</a></li>
+                  <li><a href="AoSomi.html">Áo Sơmi</a></li>
+                  <li><a href="AoKhoac.html">Áo khoác</a></li>
+                  <li><a href="#">Hoodie</a></li>
+                </ul>
+              </div>
+
+              <!-- Cột 2: Quần nam -->
+              <div class="mega-col">
+                <h4>QUẦN NAM</h4>
+                <ul>
+                  <li><a href="QuanJean.html">Quần Jean</a></li>
+                  <li><a href="QuanTay.html">Quần tây</a></li>
+                  <li><a href="QuanShort.html">Quần short</a></li>
+                </ul>
+              </div>
+
+              <!-- Cột 3: Phụ kiện -->
+              <div class="mega-col">
+                <h4>PHỤ KIỆN</h4>
+                <ul>
+                  <li><a href="#">Nịt</a></li>
+                  <li><a href="#">Giày, dép</a></li>
+                  <li><a href="#">Vớ</a></li>
+                </ul>
+              </div>
+
+              <!-- Cột 4: Đồ theo set -->
+              <div class="mega-col">
+                <h4>ĐỒ THEO SET</h4>
+                <ul>
+                  <li><a href="#">Đồ thể thao</a></li>
+                  <li><a href="#">Đồ đi biển</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li>
+          <a href="#">Phụ Kiện</a>
+        </li>
+        <li>
+          <a href="#">Sale</a>
+        </li>
+      </ul>
+
+      <!-- Search and Icon -->
+      <div class="header-action">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" placeholder="Tìm kiếm sản phẩm..." />
+        </div>
+
+        <div class="user-action">
+          <a href="login.html" title="Tài khoản">
+            <img
+              src="../icon/user-svgrepo-com.svg"
+              alt="Tài khoản"
+              class="icon"
+            />
+          </a>
+          <a href="#" title="Giỏ hàng">
+            <img
+              src="../icon/shopping-cart-svgrepo-com.svg"
+              alt="Giỏ hàng"
+              class="icon"
+            />
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- phần thân -->
+
+    <!-- Hero Banner Section -->
+    <section class="hero" style="background-image: url('../img/hoodie.jpg')"></section>  
+
+    <main class="product-container">
+    <h2 class="section-title">SẢN PHẨM NỔI BẬT</h2>
+    
+    <div class="product-grid">
+
+      <!-- HÀNG 1 -->
+      <div class="product-card">
+        <div class="product-img-wrapper"><img src="../img/sp1.jpg" alt="Sản phẩm 1"></div>
+        <div class="product-info">
+          <h3 class="product-title">Áo Thun Nam Ballpark Form Regular</h3>
+          <div class="product-action-row">
+            <span class="product-price">379,000đ</span>
+            <button class="add-to-cart-btn"><i class="fa-solid fa-cart-shopping"></i> Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrapper"><img src="../img/sp2.jpg" alt="Sản phẩm 2"></div>
+        <div class="product-info">
+          <h3 class="product-title">Áo Thun Nam Coastal Voyage Form Regular</h3>
+          <div class="product-action-row">
+            <span class="product-price">329,000đ</span>
+            <button class="add-to-cart-btn"><i class="fa-solid fa-cart-shopping"></i> Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrapper"><img src="../img/sp3.jpg" alt="Sản phẩm 3"></div>
+        <div class="product-info">
+          <h3 class="product-title">Áo Thun Nam Bear Team Form Regular</h3>
+          <div class="product-action-row">
+            <span class="product-price">329,000đ</span>
+            <button class="add-to-cart-btn"><i class="fa-solid fa-cart-shopping"></i> Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrapper"><img src="../img/sp4.jpg" alt="Sản phẩm 4"></div>
+        <div class="product-info">
+          <h3 class="product-title">Áo Thun Nam Retro Cooler Form Regular</h3>
+          <div class="product-action-row">
+            <span class="product-price">329,000đ</span>
+            <button class="add-to-cart-btn"><i class="fa-solid fa-cart-shopping"></i> Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrapper"><img src="../img/sp5.jpg" alt="Sản phẩm 5"></div>
+        <div class="product-info">
+          <h3 class="product-title">Áo Thun Nam Archive Mode Form Boxy</h3>
+          <div class="product-action-row">
+            <span class="product-price">349,000đ</span>
+            <button class="add-to-cart-btn"><i class="fa-solid fa-cart-shopping"></i> Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- HÀNG 2 -->
+      <div class="product-card">
+        <div class="product-img-wrapper"><img src="../img/sp6.jpg" alt="Sản phẩm 6"></div>
+        <div class="product-info">
+          <h3 class="product-title">Áo Sơ Mi Nam Tay Dài Premium</h3>
+          <div class="product-action-row">
+            <span class="product-price">450,000đ</span>
+            <button class="add-to-cart-btn"><i class="fa-solid fa-cart-shopping"></i> Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrapper"><img src="../img/sp7.jpg" alt="Sản phẩm 7"></div>
+        <div class="product-info">
+          <h3 class="product-title">Áo Polo Nam Form Classic</h3>
+          <div class="product-action-row">
+            <span class="product-price">390,000đ</span>
+            <button class="add-to-cart-btn"><i class="fa-solid fa-cart-shopping"></i> Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrapper"><img src="../img/sp8.jpg" alt="Sản phẩm 8"></div>
+        <div class="product-info">
+          <h3 class="product-title">Quần Jean Nam Straight Fit</h3>
+          <div class="product-action-row">
+            <span class="product-price">550,000đ</span>
+            <button class="add-to-cart-btn"><i class="fa-solid fa-cart-shopping"></i> Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrapper"><img src="../img/sp9.jpg" alt="Sản phẩm 9"></div>
+        <div class="product-info">
+          <h3 class="product-title">Quần Short Nam Co Giãn</h3>
+          <div class="product-action-row">
+            <span class="product-price">290,000đ</span>
+            <button class="add-to-cart-btn"><i class="fa-solid fa-cart-shopping"></i> Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrapper"><img src="../img/sp10.jpg" alt="Sản phẩm 10"></div>
+        <div class="product-info">
+          <h3 class="product-title">Áo Khoác Denim Vintage</h3>
+          <div class="product-action-row">
+            <span class="product-price">690,000đ</span>
+            <button class="add-to-cart-btn"><i class="fa-solid fa-cart-shopping"></i> Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- HÀNG 3 -->
+      <div class="product-card">
+        <div class="product-img-wrapper"><img src="../img/sp11.jpg" alt="Sản phẩm 11"></div>
+        <div class="product-info">
+          <h3 class="product-title">Áo Hoodie Nam Oversize</h3>
+          <div class="product-action-row">
+            <span class="product-price">480,000đ</span>
+            <button class="add-to-cart-btn"><i class="fa-solid fa-cart-shopping"></i> Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrapper"><img src="../img/sp12.jpg" alt="Sản phẩm 12"></div>
+        <div class="product-info">
+          <h3 class="product-title">Quần Tây Nam Form Slimfit</h3>
+          <div class="product-action-row">
+            <span class="product-price">420,000đ</span>
+            <button class="add-to-cart-btn"><i class="fa-solid fa-cart-shopping"></i> Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrapper"><img src="../img/sp13.jpg" alt="Sản phẩm 13"></div>
+        <div class="product-info">
+          <h3 class="product-title">Áo Tank Top Thể Thao</h3>
+          <div class="product-action-row">
+            <span class="product-price">199,000đ</span>
+            <button class="add-to-cart-btn"><i class="fa-solid fa-cart-shopping"></i> Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrapper"><img src="../img/sp14.jpg" alt="Sản phẩm 14"></div>
+        <div class="product-info">
+          <h3 class="product-title">Quần Jogger Nam Dynamic</h3>
+          <div class="product-action-row">
+            <span class="product-price">380,000đ</span>
+            <button class="add-to-cart-btn"><i class="fa-solid fa-cart-shopping"></i> Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrapper"><img src="../img/sp15.jpg" alt="Sản phẩm 15"></div>
+        <div class="product-info">
+          <h3 class="product-title">Set Đồ Thể Thao Nam Summer</h3>
+          <div class="product-action-row">
+            <span class="product-price">590,000đ</span>
+            <button class="add-to-cart-btn"><i class="fa-solid fa-cart-shopping"></i> Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- HÀNG 4 -->
+      <div class="product-card">
+        <div class="product-img-wrapper"><img src="../img/sp16.jpg" alt="Sản phẩm 16"></div>
+        <div class="product-info">
+          <h3 class="product-title">Set Đồ Đi Biển Họa Tiết</h3>
+          <div class="product-action-row">
+            <span class="product-price">520,000đ</span>
+            <button class="add-to-cart-btn"><i class="fa-solid fa-cart-shopping"></i> Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrapper"><img src="../img/sp17.jpg" alt="Sản phẩm 17"></div>
+        <div class="product-info">
+          <h3 class="product-title">Thắt Lưng Nam Da Bò Cao Cấp</h3>
+          <div class="product-action-row">
+            <span class="product-price">350,000đ</span>
+            <button class="add-to-cart-btn"><i class="fa-solid fa-cart-shopping"></i> Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrapper"><img src="../img/sp18.jpg" alt="Sản phẩm 18"></div>
+        <div class="product-info">
+          <h3 class="product-title">Kính Mát Nam Thời Trang</h3>
+          <div class="product-action-row">
+            <span class="product-price">280,000đ</span>
+            <button class="add-to-cart-btn"><i class="fa-solid fa-cart-shopping"></i> Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrapper"><img src="../img/sp19.jpg" alt="Sản phẩm 19"></div>
+        <div class="product-info">
+          <h3 class="product-title">Giày Sneaker Nam Canvas</h3>
+          <div class="product-action-row">
+            <span class="product-price">650,000đ</span>
+            <button class="add-to-cart-btn"><i class="fa-solid fa-cart-shopping"></i> Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img-wrapper"><img src="../img/sp20.jpg" alt="Sản phẩm 20"></div>
+        <div class="product-info">
+          <h3 class="product-title">Dép Sơ Lệ Nam Đúc Nguyên Khối</h3>
+          <div class="product-action-row">
+            <span class="product-price">220,000đ</span>
+            <button class="add-to-cart-btn"><i class="fa-solid fa-cart-shopping"></i> Thêm vào giỏ</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+</div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-container">
+        <!-- Cột 1: Thông tin công ty & Hotline -->
+        <div class="footer-col">
+          <h3 class="footer-heading">CÔNG TY CỔ PHẦN Q&N Store</h3>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-phone-volume contact-icon"></i>
+            <div>
+              <span class="contact-label">Hotline</span>
+              <strong class="contact-value">9999 9999</strong>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-store contact-icon"></i>
+            <div>
+              <span class="contact-label">Shop</span>
+              <a href="#" class="contact-link">Hệ thống các cửa hàng</a>
+              <h6><br />97 Man Thiện, Thủ Đức, Hồ Chí Minh</h6>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cột 2: Chính sách -->
+        <div class="footer-col">
+          <h3 class="footer-heading">CHÍNH SÁCH</h3>
+          <ul class="footer-links">
+            <li>
+              <a href="ChinhSachDoiTra_BaoHanh.html"
+                >Chính sách đổi trả, bảo hành</a
+              >
+            </li>
+            <li><a href="ChinhSachBaoMat.html">Chính sách bảo mật</a></li>
+            <li><a href="ChinhSachGiaoHang.html">Chính sách giao hàng</a></li>
+          </ul>
+        </div>
+
+        <!-- Cột 3: Chăm sóc khách hàng -->
+        <div class="footer-col">
+          <h3 class="footer-heading">CHĂM SÓC KHÁCH HÀNG</h3>
+          <ul class="footer-links">
+            <li>
+              <a href="#"
+                >Tổng đài chăm sóc khách hàng: <strong>9999 9999</strong></a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <!-- Cột 4: Tài liệu - Tuyển dụng -->
+        <div class="footer-col">
+          <h3 class="footer-heading">TÀI LIỆU - TUYỂN DỤNG</h3>
+          <ul class="footer-links">
+            <li><a href="#">Tuyển dụng</a></li>
+          </ul>
+        </div>
+
+        <!-- Cột 5: Về 5S Fashion -->
+        <div class="footer-col">
+          <h3 class="footer-heading">VỀ Q&N Store</h3>
+          <ul class="footer-links">
+            <li><a href="#">Tin tức</a></li>
+            <li><a href="#">Hệ thống cửa hàng</a></li>
+            <li><a href="#">Về chúng tôi</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
